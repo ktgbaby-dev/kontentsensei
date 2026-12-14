@@ -5,13 +5,12 @@ Work through this in order. The site already refuses live Paystack keys until th
 ## Accounts and settings (owner)
 
 - [x] Vercel project `kontentsensei` created, connected to GitHub, and deployed at https://kontentsensei.vercel.app
-
 - [ ] Neon project created (London region); pooled `DATABASE_URL` added in Vercel
 - [x] Vercel Blob store created as **Private** and connected (`BLOB_READ_WRITE_TOKEN`). Store: `kontentsensei-files`, London
 - [x] `SESSION_SECRET`, `CRON_SECRET` and `ADMIN_SETUP_TOKEN` set to long random values
 - [x] `SITE_URL` set to the live address (`https://kontentsensei.vercel.app` for now)
 - [ ] Resend: sending domain verified, `RESEND_API_KEY` and `EMAIL_FROM` set
-- [ ] Paystack **test** secret key set; test webhook URL `https://<address>/api/paystack/webhook` saved in Paystack
+- [ ] Paystack **test** secret key set; test webhook URL `https://kontentsensei.vercel.app/api/paystack/webhook` saved in Paystack
 - [ ] Deployed; `/api/health` shows the database `ok`, Paystack `test`, email `configured`, storage `vercel-blob`
 - [ ] Owner login created at `/admin`; `ADMIN_SETUP_TOKEN` removed afterwards
 
