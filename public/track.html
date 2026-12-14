@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#041325">
+<title>Find my order · KONTENT SENSEI</title>
+<meta name="description" content="Get the secure link to your order, release submission or custom request.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KONTENT SENSEI">
+<meta property="og:title" content="Find my order · KONTENT SENSEI">
+<meta property="og:description" content="Get the secure link to your order, release submission or custom request.">
+<meta property="og:image" content="/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/unbounded-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/manrope-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main id="main">
+<section class="page-hero"><div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <span>Find my order</span></nav>
+  <p class="eyebrow" id="hero-eyebrow">Track</p>
+  <h1 id="hero-title">Find my order</h1>
+  <p class="lead" id="hero-lead">Enter the email address you used and your reference. We'll email you the secure link to your order, release or request.</p>
+</div></section>
+<section class="section-tight"><div class="narrow">
+  <form class="form card" id="form" novalidate>
+    <div class="form-grid">
+      <div class="field"><label for="email">Email address</label><input class="input" id="email" name="email" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="reference">Reference</label><input class="input" id="reference" name="reference" placeholder="e.g. KS-7KQ2MD" autocapitalize="characters" required><p class="hint">Starts with KS-, KSD- or KSQ-. It's in your confirmation email.</p></div>
+    </div>
+    <div id="msg"></div>
+    <div class="btn-row"><button class="btn btn-primary" type="submit">Email me the link</button></div>
+  </form>
+</div></section>
+</main>
+<div id="site-footer"></div>
+<script type="module" src="/assets/js/pages/track.js"></script>
+</body>
+</html>
