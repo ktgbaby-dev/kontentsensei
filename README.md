@@ -16,6 +16,8 @@ Music marketing, promotion and distribution platform. It has four parts:
 
 Payments use **Paystack** (NGN), verified on the server and by signed webhooks. Emails use **Resend**, queued and retried. Data lives in **Postgres** (Neon) and files in a **private Vercel Blob** store.
 
+**Live (setup in progress):** https://kontentsensei.vercel.app. It deploys automatically from `main`. It still needs a database, Paystack and Resend; see [Deployment](docs/DEPLOYMENT.md).
+
 ## Stack
 
 - **Node.js 24**, no framework.

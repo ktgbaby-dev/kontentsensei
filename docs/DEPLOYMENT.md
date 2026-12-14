@@ -6,14 +6,17 @@ The site is one Vercel project: static pages in `public/` and a single serverles
 
 Done:
 
-- **Vercel project** `kontentsensei` is connected to GitHub `ktgbaby-dev/kontentsensei`. Every push to `main` deploys to production.
+- **Vercel project** `kontentsensei` is live at https://kontentsensei.vercel.app and connected to GitHub `ktgbaby-dev/kontentsensei`. Every push to `main` deploys to production. The functions run in London (`lhr1`).
 - **Blob store** `kontentsensei-files` is private, in London (`lhr1`), and connected. `BLOB_READ_WRITE_TOKEN` was set by Vercel.
+- **`SITE_URL`** is set to `https://kontentsensei.vercel.app`. Change it when the domain is connected.
 - **Server secrets** `SESSION_SECRET`, `CRON_SECRET` and `ADMIN_SETUP_TOKEN` are set with random values. The first two are write-only. The setup code can be revealed in Vercel → Project → Settings → Environment Variables.
+
+Until the database is connected, the public pages load but the services page says the database isn't set up, and checkout and the dashboard can't work.
 
 Still needed:
 
 - **Database:** Neon, then `DATABASE_URL` (step 1)
-- **Payments:** Paystack test key and webhook URL (step 4)
+- **Payments:** Paystack test key, plus the webhook URL `https://kontentsensei.vercel.app/api/paystack/webhook` (step 4)
 - **Email:** Resend key, sending domain and `EMAIL_FROM` (step 5)
 - **Owner login:** created after the database exists (step 6)
 
