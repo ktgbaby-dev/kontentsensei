@@ -11,11 +11,10 @@ Done:
 - **`SITE_URL`** is set to `https://kontentsensei.vercel.app`. Change it when the domain is connected.
 - **Server secrets** `SESSION_SECRET`, `CRON_SECRET` and `ADMIN_SETUP_TOKEN` are set with random values. The first two are write-only. The setup code can be revealed in Vercel → Project → Settings → Environment Variables.
 
-Until the database is connected, the public pages load but the services page says the database isn't set up, and checkout and the dashboard can't work.
+- **Database:** Neon, connected through the Vercel Storage tab. It set `DATABASE_URL` (pooled) and related variables. Tables are created automatically on first use.
 
 Still needed:
 
-- **Database:** Neon, then `DATABASE_URL` (step 1)
 - **Payments:** Paystack test key, plus the webhook URL `https://kontentsensei.vercel.app/api/paystack/webhook` (step 4)
 - **Email:** Resend key, sending domain and `EMAIL_FROM` (step 5)
 - **Owner login:** created after the database exists (step 6)

@@ -5,7 +5,7 @@ Work through this in order. The site already refuses live Paystack keys until th
 ## Accounts and settings (owner)
 
 - [x] Vercel project `kontentsensei` created, connected to GitHub, and deployed at https://kontentsensei.vercel.app
-- [ ] Neon project created (London region); pooled `DATABASE_URL` added in Vercel
+- [x] Neon database connected through Vercel Storage (adds the pooled `DATABASE_URL`)
 - [x] Vercel Blob store created as **Private** and connected (`BLOB_READ_WRITE_TOKEN`). Store: `kontentsensei-files`, London
 - [x] `SESSION_SECRET`, `CRON_SECRET` and `ADMIN_SETUP_TOKEN` set to long random values
 - [x] `SITE_URL` set to the live address (`https://kontentsensei.vercel.app` for now)
