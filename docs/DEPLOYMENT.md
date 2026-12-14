@@ -2,7 +2,22 @@
 
 The site is one Vercel project: static pages in `public/` and a single serverless function (`api/index.js`) for every `/api/*` call. Data lives in Postgres (Neon), uploaded files in a private Vercel Blob store, payments go through Paystack (NGN) and emails through Resend.
 
-Nothing below has been created yet. Each step needs the owner's own accounts.
+## Current status (14 December 2026)
+
+Done:
+
+- **Vercel project** `kontentsensei` is connected to GitHub `ktgbaby-dev/kontentsensei`. Every push to `main` deploys to production.
+- **Blob store** `kontentsensei-files` is private, in London (`lhr1`), and connected. `BLOB_READ_WRITE_TOKEN` was set by Vercel.
+- **Server secrets** `SESSION_SECRET`, `CRON_SECRET` and `ADMIN_SETUP_TOKEN` are set with random values. The first two are write-only. The setup code can be revealed in Vercel → Project → Settings → Environment Variables.
+
+Still needed:
+
+- **Database:** Neon, then `DATABASE_URL` (step 1)
+- **Payments:** Paystack test key and webhook URL (step 4)
+- **Email:** Resend key, sending domain and `EMAIL_FROM` (step 5)
+- **Owner login:** created after the database exists (step 6)
+
+Steps 2 and 3 below are already done. They stay here in case the project ever needs rebuilding.
 
 ## 1. Database: Neon
 
